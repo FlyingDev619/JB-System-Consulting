@@ -1,0 +1,209 @@
+.card {
+  &:hover {
+    cursor: pointer;
+    transform: translateY(-5px);
+    transition: all 0.3s ease-in-out;
+  }
+
+  &-info {
+    display: flex;
+    flex-direction: column;
+    padding: 12px;
+
+    .info {
+      &-status {
+        display: flex;
+        flex-direction: row;
+
+        &__icon {
+          font: 500 20px / 28px SF Pro Display;
+          letter-spacing: -1%;
+          text-align: center;
+          color: #ff7c27;
+        }
+
+        &__number {
+          font: 500 40px / 48px SF Pro Display;
+          letter-spacing: -1%;
+          text-align: center;
+          color: #2a2a28;
+        }
+      }
+      &-title {
+        padding-left: 17px;
+        font: 400 16px SF Pro Display;
+        line-height: 100%;
+        letter-spacing: 5%;
+        color: #2a2a28;
+      }
+    }
+  }
+
+  &-recent {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+
+    &__image {
+      width: 100%;
+      border-radius: 20px;
+    }
+
+    &__name {
+      font: 700 24px / 32px SF Pro Display;
+      letter-spacing: -0.6px;
+      vertical-align: middle;
+      color: #2a2a28;
+    }
+  }
+
+  &-experience {
+    display: flex;
+    flex-direction: row;
+    gap: 16px;
+    padding: 24px 0px;
+
+    .experience {
+      &-icon {
+        padding-top: 4px;
+        width: 32px;
+        height: 32px;
+      }
+
+      &-info {
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+
+        .info {
+          &-head {
+            display: flex;
+            flex-direction: column;
+            gap: 4px;
+
+            .head {
+              &-title {
+                font: 700 32px / 40px SF Pro Display;
+                letter-spacing: -1%;
+                color: #1b1b1a;
+              }
+
+              &-job {
+                display: flex;
+                flex-direction: row;
+                flex-wrap: wrap;
+                align-items: center;
+                gap: 8px;
+                font: 500 20px / 32px SF Pro Display;
+                letter-spacing: -1%;
+                text-transform: uppercase;
+                color: #2a2a28;
+
+                &__name {
+                  white-space: nowrap;
+                }
+
+                &__type {
+                  white-space: nowrap;
+                }
+
+                &__period {
+                  white-space: nowrap;
+                }
+              }
+            }
+          }
+
+          &-body {
+            font: 500 24px / 32px SF Pro Display;
+            letter-spacing: -1%;
+            color: #7f7f7a;
+          }
+        }
+      }
+    }
+  }
+
+  &-feedback {
+    display: flex !important;
+    flex-direction: column;
+    align-items: center;
+    gap: 24px;
+    border: 1px solid #7f7f7a;
+    border-radius: 24px;
+    padding: 32px;
+    width: 600px !important;
+    height: 350px;
+    background-color: #383835;
+
+    @include mq(tablet, max) {
+      width: 310px !important;
+      height: 324px;
+      gap: 16px;
+      padding: 16px;
+    }
+
+    .feedback {
+      &-description {
+        font: 500 24px / 32px SF Pro Display;
+        letter-spacing: -1%;
+        color: white;
+
+        @include mq(tablet, max) {
+          font: 400 16px / 24px SF Pro Display;
+        }
+      }
+      &-info {
+        display: flex;
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        align-items: center;
+        gap: 16px;
+        width: 100%;
+
+        @include mq(tablet, max) {
+          justify-content: flex-start;
+        }
+
+        .info {
+          &-photo {
+            width: 70px;
+            height: 70px;
+
+            @include mq(tablet, max) {
+              width: 56px;
+              height: 56px;
+            }
+          }
+
+          &-name {
+            display: flex;
+            flex-direction: column;
+            gap: 4px;
+
+            &__text {
+              font: 500 24px / 32px SF Pro Display;
+              letter-spacing: -1%;
+              color: white;
+
+              @include mq(tablet, max) {
+                font: 500 16px / 24px SF Pro Display;
+              }
+            }
+
+            &__position {
+              font: 500 20px / 30px SF Pro Display;
+              letter-spacing: -1%;
+              color: #7f7f7a;
+
+              @include mq(tablet, max) {
+                font: 500 14px / 20px SF Pro Display;
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

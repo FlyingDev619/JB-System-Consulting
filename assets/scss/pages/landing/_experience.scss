@@ -1,0 +1,125 @@
+.experience {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  width: 100%;
+  background-image: url("/assets/img/experience-grid.png");
+
+  & .container {
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+    padding: 100px 150px;
+    max-width: 1440px;
+
+    @include mq(tablet-wide, max) {
+      padding: 50px;
+    }
+
+    @include mq(tablet, max) {
+      padding: 24px 16px;
+      gap: 24px;
+    }
+  }
+
+  &-head {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+
+    &__title {
+      font: 500 64px / 72px SF Pro Display;
+      letter-spacing: -1%;
+      color: #2a2a28;
+
+      @include mq(tablet-wide, max) {
+        font: 500 48px / 56px SF Pro Display;
+      }
+    }
+  }
+
+  &-body {
+    display: flex;
+    flex-direction: row;
+    gap: 50px;
+
+    @include mq(tablet, max) {
+      flex-direction: column-reverse;
+    }
+
+    .body {
+      &-image {
+        position: relative;
+
+        @include mq(tablet, min) {
+          width: 467px;
+        }
+
+        @include mq(tablet, max) {
+          display: flex;
+          flex-direction: row;
+          justify-content: center;
+          flex: 1;
+          height: 664px;
+          overflow: hidden;
+        }
+
+        img {
+          position: absolute;
+          max-width: 467px;
+          width: 467px;
+          height: 664px;
+
+          @include mq(tablet, min) {
+            right: 0px;
+          }
+
+          @include mq(tablet, max) {
+            position: relative;
+          }
+        }
+      }
+
+      &-group {
+        display: flex;
+        flex-direction: column;
+        gap: 50px;
+        min-width: 402px;
+        width: 582px;
+
+        @include mq(tablet-wide, max) {
+          width: 402px;
+        }
+
+        @include mq(tablet, max) {
+          min-width: 320px;
+          width: 100%;
+        }
+
+        .group {
+          &-cards {
+            display: flex;
+            flex-direction: column;
+          }
+
+          &-buttons {
+            display: flex;
+            flex-direction: row;
+            gap: 16px;
+            padding-left: 48px;
+
+            @include mq(desktop, max) {
+              flex-direction: column;
+            }
+
+            &__button {
+              @include mq(tablet, max) {
+                width: 100%;
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

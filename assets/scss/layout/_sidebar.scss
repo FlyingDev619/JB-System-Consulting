@@ -1,0 +1,80 @@
+.sidebar {
+  // display: none;
+  position: fixed;
+  top: 0px;
+  right: 0px;
+  margin-right: -299px;
+  width: 300px;
+  height: 100%;
+  background-color: white;
+  z-index: 1000;
+  transition: all 0.25s;
+
+  @include mq(phone-wide, max) {
+    width: 200px;
+  }
+
+  &.active {
+    // display: flex;
+    margin-right: 0px;
+  }
+
+  & .container {
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+    width: 100%;
+    padding: 0px 50px;
+
+    @include mq(phone-wide, max) {
+      padding: 0px 16px;
+    }
+  }
+
+  &-head {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding-top: 16px;
+
+    &__title {
+      align-content: center;
+      font: 400 16px / 24px SF Pro Display;
+      letter-spacing: 0%;
+      color: #7f7f7a;
+    }
+  }
+
+  &-nav {
+    .nav {
+      &-menu {
+        list-style: none;
+        display: flex;
+        flex-direction: column;
+        gap: 24px;
+
+        &__item {
+          a {
+            font: 500 16px / 24px SF Pro Display;
+            letter-spacing: -3%;
+            vertical-align: middle;
+            color: #999996;
+          }
+
+          &.selected {
+            a {
+              font: 700 16px / 24px SF Pro Display;
+              letter-spacing: -3%;
+              vertical-align: middle;
+              color: #444444;
+            }
+          }
+        }
+      }
+    }
+  }
+
+  &-button {
+    width: 100%;
+  }
+}

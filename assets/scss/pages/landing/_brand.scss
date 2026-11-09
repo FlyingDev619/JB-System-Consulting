@@ -1,0 +1,43 @@
+.brand {
+  &.slider {
+    width: 100%;
+    margin: 0;
+  }
+
+  & .slick-slide {
+    margin: 0px 20px;
+  }
+
+  & .slick-slide img {
+    width: 100%;
+  }
+
+  & .slick-prev:before {
+    color: black;
+  }
+  & .slick-next:before {
+    color: black;
+  }
+
+  & .slick-list {
+    width: 100%;
+  }
+
+  & .slick-slide {
+    transition: all ease-in-out 0.3s;
+    opacity: 1;
+
+    margin: 0px;
+    border-top: 1px solid black;
+    border-bottom: 1px solid black;
+    height: 80px !important;
+  }
+
+  & .slick-active {
+    opacity: 0.5;
+  }
+
+  & .slick-current {
+    opacity: 1;
+  }
+}

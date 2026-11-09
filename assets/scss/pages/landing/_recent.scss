@@ -1,0 +1,66 @@
+.recent {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  width: 100%;
+
+  & .container {
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+    padding: 100px 150px;
+    max-width: 1440px;
+
+    @include mq(tablet, max) {
+      gap: 24px;
+      padding: 25px 16px;
+    }
+
+    @include mq(tablet-wide, max) {
+      padding: 50px;
+    }
+  }
+
+  &-head {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+
+    @include mq(tablet, max) {
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 16px;
+    }
+
+    &__title {
+      font: 500 64px / 72px SF Pro Display;
+      letter-spacing: -1%;
+      color: #2a2a28;
+
+      @include mq(tablet, max) {
+        font: 500 48px / 56px SF Pro Display;
+      }
+    }
+
+    &__button {
+      height: fit-content;
+    }
+  }
+
+  &-body {
+    list-style: none;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 32px;
+
+    &__card {
+      width: calc((100% - 32px) / 2);
+
+      @include mq(tablet-small, max) {
+        width: 100%;
+      }
+    }
+  }
+}

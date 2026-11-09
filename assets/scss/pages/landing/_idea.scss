@@ -1,0 +1,62 @@
+.idea {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  width: 100%;
+  background-size: 100% 100%;
+  background-image: url("/assets/img/idea-background.png");
+  background-repeat: no-repeat;
+
+  & .container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 32px;
+    max-width: 1440px;
+    padding: 60px 376px 104px 376px;
+
+    @include mq(desktop, max) {
+      padding: 60px 74px;
+    }
+
+    @include mq(tablet, max) {
+      padding: 50px 16px 80px 16px;
+    }
+  }
+
+  &-talk {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    width: 688px;
+
+    @include mq(tablet, max) {
+      width: 342px;
+    }
+
+    &__title {
+      font: 700 98px / 104px SF Pro Display;
+      letter-spacing: -4.5px;
+      text-align: center;
+      color: #2a2a28;
+
+      @include mq(tablet, max) {
+        font: 700 48px / 56px SF Pro Display;
+        letter-spacing: -2px;
+      }
+    }
+
+    &__description {
+      font: 400 22px / 38px Inter;
+      letter-spacing: 0px;
+      text-align: center;
+      vertical-align: middle;
+      color: #2a2a28;
+
+      @include mq(tablet, max) {
+        font: 400 18px / 28px Inter;
+      }
+    }
+  }
+}

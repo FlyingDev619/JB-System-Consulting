@@ -1,0 +1,75 @@
+.testimonial {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  width: 100%;
+  background-color: #1b1b1a;
+
+  .container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 50px;
+    max-width: 1440px;
+    padding: 100px 150px;
+
+    @include mq(desktop, max) {
+      padding: 50px;
+    }
+
+    @include mq(tablet, max) {
+      gap: 24px;
+      padding: 24px 16px;
+    }
+  }
+
+  &-head {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+    &__text {
+      font: 500 48px / 60px SF Pro Display;
+      letter-spacing: -1%;
+      text-align: center;
+      color: white;
+
+      @include mq(tablet, max) {
+        font: 500 32px / 40px SF Pro Display;
+      }
+    }
+  }
+
+  &-body {
+    display: block;
+    width: 100%;
+
+    .slick-slide {
+      position: relative;
+      display: flex !important; /* Forces the slide track item to act as a flex container */
+      justify-content: center; /* Horizontally centers the image/content */
+      align-items: center;
+      margin: 0px -50px;
+      scale: 0.8;
+      opacity: 0.5;
+      overflow: hidden;
+      transition: all ease-in-out 0.3s;
+      z-index: 1;
+    }
+
+    .slick-current {
+      position: relative;
+      opacity: 1;
+      scale: 1;
+      transform: scaleX(1);
+      overflow: visible;
+      z-index: 10;
+    }
+
+    .slick-list {
+      overflow-x: clip;
+      overflow-y: visible;
+      padding: 0 !important;
+    }
+  }
+}

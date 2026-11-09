@@ -1,0 +1,161 @@
+// -----------------------------------------------------------------------------
+// This file contains all styles related to the footer of the site/application.
+// -----------------------------------------------------------------------------
+.footer {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  width: 100%;
+  padding: 0px 150px;
+
+  @include mq(desktop, max) {
+    padding: 0px 16px;
+  }
+
+  & .container {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    border: 1px solid black;
+    border-radius: 24px;
+    margin: 24px 0px;
+    padding: 0;
+    max-width: 1140px;
+    background-color: #f6f6f6;
+
+    @include mq(tablet-middle, max) {
+      flex-direction: column;
+      margin: 16px 0px;
+    }
+  }
+
+  &-manager {
+    display: flex;
+    flex-direction: row;
+    gap: 12px;
+    border-right: 1px solid #7f7f7a;
+    padding: 25px 24px;
+
+    @include mq(desktop, max) {
+      padding: 25px 16px;
+    }
+
+    @include mq(tablet-middle, max) {
+      justify-content: center;
+      border-right: none;
+      border-bottom: 1px solid #7f7f7a;
+      width: 100%;
+      padding: 16px 0px;
+    }
+
+    img {
+      width: 50px;
+      height: 50px;
+    }
+
+    span {
+      align-content: center;
+      font: 700 16px / 32px SF Pro Display;
+      line-height: 32px;
+      letter-spacing: 0%;
+    }
+  }
+
+  &-social {
+    display: flex;
+    flex-direction: row;
+    gap: 16px;
+    border-right: 1px solid #7f7f7a;
+    padding: 32px;
+
+    @include mq(desktop, max) {
+      padding: 32px 16px;
+    }
+
+    @include mq(tablet-middle, max) {
+      justify-content: center;
+      border-right: none;
+      border-bottom: 1px solid #7f7f7a;
+      width: 100%;
+      padding: 16px 0px;
+    }
+
+    &__link {
+      display: flex;
+      flex-direction: row;
+      justify-content: center;
+      align-items: center;
+      border-radius: 50%;
+      width: 36px;
+      height: 36px;
+      background-color: #2a2a28;
+
+      img {
+        width: 18px;
+        height: 18px;
+      }
+    }
+  }
+
+  &-contact {
+    display: flex;
+    flex: 1;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    border: none;
+    border-right: 1px solid #7f7f7a;
+    height: 100%;
+    background-color: #e0e0e0;
+
+    &:hover {
+      cursor: pointer;
+    }
+
+    @include mq(tablet-middle, max) {
+      justify-content: center;
+      border-right: none;
+      border-bottom: 1px solid #7f7f7a;
+      width: 100%;
+      padding: 16px 0px;
+    }
+
+    img {
+      width: 24px;
+      height: 24px;
+    }
+
+    span {
+      font: 700 24px / 32px SF Pro Display;
+      letter-spacing: -0.6px;
+      text-align: center;
+      color: #2a2a28;
+
+      strong {
+        @include mq(desktop, max) {
+          display: none;
+        }
+      }
+    }
+  }
+
+  &-copyright {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    padding: 39px 16px;
+    font: 400 14px / 22px SF Pro Display;
+    letter-spacing: 0px;
+    text-align: center;
+    color: #2a2a28;
+
+    @include mq(tablet-middle, max) {
+      justify-content: center;
+      border-right: none;
+      width: 100%;
+      padding: 16px 0px;
+    }
+  }
+}

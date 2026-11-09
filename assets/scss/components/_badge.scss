@@ -1,0 +1,75 @@
+.badge {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 8px;
+  border: 1px solid #cdcdcd;
+  border-radius: 100px;
+  padding: 6px 20px;
+  width: fit-content;
+  background-color: white;
+
+  &-icon {
+    width: 20px;
+    height: 20px;
+  }
+
+  &-text {
+    font: 500 24px / 40px SF Pro Display;
+    letter-spacing: -1%;
+    text-align: center;
+    color: #2a2a28;
+  }
+
+  &.black {
+    background-color: #1b1b1a;
+
+    .badge-text {
+      color: #7f7f7a;
+    }
+  }
+
+  &-skill {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 8px;
+    border: 1px solid #7f7f7a;
+    border-radius: 100px;
+    padding: 8px 16px;
+    background-color: #f6f6f6;
+
+    .skill {
+      &-icon {
+        width: 24px;
+        height: 24px;
+      }
+
+      &-name {
+        font: 700 16px / 24px SF Pro Display;
+        letter-spacing: -1%;
+        text-align: center;
+        color: #2a2a28;
+
+        @include mq(phone, max) {
+          font: 700 12px / 18px SF Pro Display;
+        }
+      }
+    }
+
+    &-more {
+      display: flex;
+      flex-direction: row;
+      align-items: center;
+      border: 1px solid #7f7f7a;
+      border-radius: 100px;
+      padding: 8px 16px;
+      background-color: #f6f6f6;
+
+      font: 700 16px / 24px SF Pro Display;
+      letter-spacing: -1%;
+      text-align: center;
+      color: #2a2a28;
+    }
+  }
+}

@@ -1,0 +1,70 @@
+.service {
+  position: relative;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  width: 100%;
+  background-color: #f6f6f6;
+
+  & .container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 50px;
+    padding: 100px 150px;
+    z-index: 1;
+
+    @include mq(tablet-wide, max) {
+      padding: 50px;
+    }
+
+    @include mq(tablet, max) {
+      padding: 24px;
+    }
+  }
+
+  &-head {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+
+    .head {
+      &-title {
+        font: 500 64px / 72px SF Pro Display;
+        letter-spacing: -1%;
+        color: #2a2a28;
+
+        @include mq(tablet, max) {
+          font: 500 32px / 40px SF Pro Display;
+        }
+      }
+    }
+  }
+
+  &-main {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 16px;
+    width: 100%;
+
+    @include mq(tablet-wide, max) {
+      flex-direction: column;
+    }
+  }
+
+  &-button {
+    width: fit-content;
+  }
+
+  &-background {
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100%;
+
+    img {
+      height: 100%;
+    }
+  }
+}

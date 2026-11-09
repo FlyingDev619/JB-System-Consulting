@@ -1,0 +1,992 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fly - JB System Consulting</title>
+    <!-- Import Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.cdnfonts.com/css/sf-pro-display"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="assets/scss/vendor/slick/slick.css" />
+    <link rel="stylesheet" href="assets/scss/vendor/slick/slick-theme.css" />
+    <link rel="stylesheet" href="assets/css/style.min.css" />
+  </head>
+  <body>
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <div class="container">
+        <div class="sidebar-head">
+          <span class="sidebar-head__title">Menu</span>
+          <button
+            class="sidebar-head__hamburger hamburger"
+            onclick="toggleHamburger()"
+          >
+            <span class="hamburger-default"></span>
+          </button>
+        </div>
+        <nav class="sidebar-nav">
+          <ul class="nav-menu">
+            <li class="nav-menu__item"><a href="#home">HOME</a></li>
+            <li class="nav-menu__item">
+              <a href="#service">SERVICE</a>
+            </li>
+            <li class="nav-menu__item">
+              <a href="#recent">RESOURCE</a>
+            </li>
+            <li class="nav-menu__item">
+              <a href="#about">ABOUT ME</a>
+            </li>
+            <li class="nav-menu__item">
+              <a href="#experience">RESUME</a>
+            </li>
+          </ul>
+        </nav>
+        <button class="sidebar-button button-primary">CONTACT ME</button>
+      </div>
+    </aside>
+    <!-- /Sidebar -->
+
+    <!-- Header -->
+    <header class="header">
+      <div class="container">
+        <a href="/" class="header-logo">Jim Boyd</a>
+        <nav class="header-nav">
+          <ul class="nav-menu">
+            <li class="nav-menu__item"><a href="#home">HOME</a></li>
+            <li class="nav-menu__item">
+              <a href="#service">SERVICE</a>
+            </li>
+            <li class="nav-menu__item">
+              <a href="#recent">RESOURCE</a>
+            </li>
+            <li class="nav-menu__item">
+              <a href="#about">ABOUT ME</a>
+            </li>
+            <li class="nav-menu__item">
+              <a href="#experience">RESUME</a>
+            </li>
+          </ul>
+        </nav>
+        <div class="header-buttons">
+          <button class="header-buttons__contact button-primary">
+            CONTACT ME
+          </button>
+          <button
+            class="header-buttons__hamburger hamburger"
+            onclick="toggleHamburger()"
+          >
+            <span class="hamburger-default"></span>
+          </button>
+        </div>
+      </div>
+    </header>
+    <!-- /Header -->
+
+    <!-- Main -->
+    <main class="main" role="main">
+      <!-- Begin Hero Section -->
+      <section id="hero" class="hero">
+        <div class="container">
+          <div class="hero-info">
+            <img class="info-photo" src="assets/img/photo.png" alt="Photo" />
+            <ul class="info-group">
+              <li class="info-group__item card card-info exp">
+                <div class="info-status">
+                  <span class="info-status__icon">+</span>
+                  <span class="info-status__number">25</span>
+                </div>
+                <span class="info-title">YEARS <br />EXPERIENCE</span>
+              </li>
+              <li class="info-group__item card card-info proj">
+                <div class="info-status">
+                  <span class="info-status__icon">+</span>
+                  <span class="info-status__number">300</span>
+                </div>
+                <span class="info-title">Successful <br />Projects</span>
+              </li>
+              <li class="info-group__item card card-info cli">
+                <div class="info-status">
+                  <span class="info-status__icon">+</span>
+                  <span class="info-status__number">140</span>
+                </div>
+                <span class="info-title">Satisfied <br />Clients</span>
+              </li>
+            </ul>
+          </div>
+          <div class="hero-intro">
+            <div class="intro-top">
+              <h1>I’m Jim Boyd ,</h1>
+              <span>a senior software engineer</span>
+            </div>
+            <h1 class="intro-bottom">
+              based in Albuquerque NM. Available for freelance & collaborations.
+            </h1>
+          </div>
+          <div class="hero-gallery variable slider">
+            <div class="item">
+              <img src="assets/img/image1.png" />
+            </div>
+            <div class="item">
+              <img src="assets/img/image2.png" />
+            </div>
+            <div class="item">
+              <img src="assets/img/image3.png" />
+            </div>
+            <div class="item">
+              <img src="assets/img/image4.png" />
+            </div>
+            <div class="item">
+              <img src="assets/img/image5.png" />
+            </div>
+            <div class="item">
+              <img src="assets/img/image6.png" />
+            </div>
+          </div>
+        </div>
+        <picture class="hero-background">
+          <img src="assets/img/hero-background.svg" alt="Hero Background" />
+        </picture>
+      </section>
+      <!-- End Hero Section -->
+
+      <!-- Begin Brand Section -->
+      <section id="brand" class="brand variable slider">
+        <div class="item">
+          <img src="assets/img/brand1.png" alt="Brand" />
+        </div>
+        <div class="item">
+          <img src="assets/img/brand2.png" alt="Brand" />
+        </div>
+        <div class="item">
+          <img src="assets/img/brand3.png" alt="Brand" />
+        </div>
+        <div class="item">
+          <img src="assets/img/brand4.png" alt="Brand" />
+        </div>
+        <div class="item">
+          <img src="assets/img/brand5.png" alt="Brand" />
+        </div>
+        <div class="item">
+          <img src="assets/img/brand6.png" alt="Brand" />
+        </div>
+        <div class="item">
+          <img src="assets/img/brand7.png" alt="Brand" />
+        </div>
+        <div class="item">
+          <img src="assets/img/brand8.png" alt="Brand" />
+        </div>
+        <div class="item">
+          <img src="assets/img/brand9.png" alt="Brand" />
+        </div>
+        <div class="item">
+          <img src="assets/img/brand10.png" alt="Brand" />
+        </div>
+      </section>
+      <!-- End Brand Section -->
+
+      <!-- Begin About Section -->
+      <section id="about" class="about">
+        <div class="container">
+          <div class="about-introduction">
+            <div class="introduction-badge badge">
+              <img
+                class="badge-icon"
+                src="assets/img/circle(orange).png"
+                alt="Circle"
+              />
+              <span class="badge-text">Open Network</span>
+            </div>
+            <p class="introduction-text">
+              "I have a roll your sleeve up work ethic and I have a high degree
+              of enthusiasm for application development.
+              <span
+                >My experience, devotion and education have earned a solid
+                return of investment on my endeavors."</span
+              >
+            </p>
+            <button class="introduction-button button-secondary white bordered">
+              <span class="button-secondary__text">SEE MORE ABOUT ME</span>
+              <img
+                class="button-secondary__icon"
+                src="assets/img/right(dark).png"
+                alt="Right"
+              />
+            </button>
+          </div>
+          <picture class="about-pill">
+            <img
+              class="about-pill__image"
+              src="assets/img/pill.png"
+              alt="Pill"
+            />
+          </picture>
+        </div>
+      </section>
+      <!-- End About Section -->
+
+      <!-- Begin Project Section -->
+      <section id="project" class="project">
+        <div class="container">
+          <h2 class="project-title">
+            Have a new project? Need a hand with an existing or failing project?
+          </h2>
+          <button class="project-button button-secondary white">
+            <span class="button-secondary__text">SEND ME AN EMAIL</span>
+            <img
+              class="button-secondary__icon"
+              src="assets/img/right(dark).png"
+              alt="Right"
+            />
+          </button>
+        </div>
+      </section>
+      <!-- End Project Section -->
+
+      <!-- Begin Service Section -->
+      <section id="service" class="service">
+        <div class="container">
+          <div class="service-head">
+            <div class="head-badge badge">
+              <img
+                class="badge-icon"
+                src="assets/img/circle(pink).png"
+                alt="Circle"
+              />
+              <span class="badge-text">Services</span>
+            </div>
+            <h2 class="head-title">
+              Over 20 Years of IT and Software Development
+            </h2>
+          </div>
+          <div class="service-main">
+            <div class="service-main__accordion accordion">
+              <div class="accordion-main">
+                <span class="main-head">Web & Mobile Design</span>
+                <div class="main-body">
+                  <p class="body-description">
+                    App development, or application development, is the process
+                    of creating software applications. It involves planning,
+                    designing, coding, testing, and maintaining software.
+                  </p>
+                  <div class="body-skills">
+                    <div class="body-skills__skill badge-skill">
+                      <img class="skill-icon" src="assets/img/react.png" />
+                      <span class="skill-name">REACT.JS</span>
+                    </div>
+                    <div class="body-skills__skill badge-skill">
+                      <img class="skill-icon" src="assets/img/next.png" />
+                      <span class="skill-name">NEXT.JS</span>
+                    </div>
+                    <div class="body-skills__skill badge-skill">
+                      <img class="skill-icon" src="assets/img/electron.png" />
+                      <span class="skill-name">ELECTRON</span>
+                    </div>
+                    <div class="body-skills__skill badge-skill">
+                      <img class="skill-icon" src="assets/img/tauri.png" />
+                      <span class="skill-name">TAURI</span>
+                    </div>
+                    <div class="body-skills__skill badge-skill">
+                      <img class="skill-icon" src="assets/img/angular.png" />
+                      <span class="skill-name">ANGULAR</span>
+                    </div>
+                    <div class="body-skills__skill badge-skill">
+                      <img class="skill-icon" src="assets/img/scss.png" />
+                      <span class="skill-name">SCSS</span>
+                    </div>
+                    <div class="body-skills__skill badge-skill">
+                      <img class="skill-icon" src="assets/img/figma.png" />
+                      <span class="skill-name">FIGMA</span>
+                    </div>
+                    <div class="body-skills__skill badge-skill">
+                      <img class="skill-icon" src="assets/img/wireframe.png" />
+                      <span class="skill-name">WIREFRAME</span>
+                    </div>
+                    <div class="body-skills__skill badge-skill more">
+                      <span class="skill-name">MORE+</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <button class="accordion-button" onclick="toggleAccordion(0)">
+                <img class="accordion-button__icon" alt="accordion icon" />
+              </button>
+            </div>
+            <div class="service-main__accordion accordion active">
+              <div class="accordion-main">
+                <span class="main-head">App Development</span>
+                <div class="main-body active">
+                  <p class="body-description">
+                    App development, or application development, is the process
+                    of creating software applications. It involves planning,
+                    designing, coding, testing, and maintaining software.
+                  </p>
+                  <div class="body-skills">
+                    <div class="body-skills__skill badge-skill">
+                      <img class="skill-icon" src="assets/img/react.png" />
+                      <span class="skill-name">REACT.JS</span>
+                    </div>
+                    <div class="body-skills__skill badge-skill">
+                      <img class="skill-icon" src="assets/img/next.png" />
+                      <span class="skill-name">NEXT.JS</span>
+                    </div>
+                    <div class="body-skills__skill badge-skill">
+                      <img class="skill-icon" src="assets/img/electron.png" />
+                      <span class="skill-name">ELECTRON</span>
+                    </div>
+                    <div class="body-skills__skill badge-skill">
+                      <img class="skill-icon" src="assets/img/tauri.png" />
+                      <span class="skill-name">TAURI</span>
+                    </div>
+                    <div class="body-skills__skill badge-skill">
+                      <img class="skill-icon" src="assets/img/angular.png" />
+                      <span class="skill-name">ANGULAR</span>
+                    </div>
+                    <div class="body-skills__skill badge-skill">
+                      <img class="skill-icon" src="assets/img/scss.png" />
+                      <span class="skill-name">SCSS</span>
+                    </div>
+                    <div class="body-skills__skill badge-skill">
+                      <img class="skill-icon" src="assets/img/figma.png" />
+                      <span class="skill-name">FIGMA</span>
+                    </div>
+                    <div class="body-skills__skill badge-skill">
+                      <img class="skill-icon" src="assets/img/wireframe.png" />
+                      <span class="skill-name">WIREFRAME</span>
+                    </div>
+                    <div class="body-skills__skill badge-skill more">
+                      <span class="skill-name">MORE+</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <button
+                class="accordion-button active"
+                onclick="toggleAccordion(1)"
+              >
+                <img class="accordion-button__icon" alt="accordion icon" />
+              </button>
+            </div>
+            <div class="service-main__accordion accordion">
+              <div class="accordion-main">
+                <span class="main-head">Consultancy</span>
+                <div class="main-body">
+                  <p class="body-description">
+                    App development, or application development, is the process
+                    of creating software applications. It involves planning,
+                    designing, coding, testing, and maintaining software.
+                  </p>
+                  <div class="body-skills">
+                    <div class="body-skills__skill badge-skill">
+                      <img class="skill-icon" src="assets/img/react.png" />
+                      <span class="skill-name">REACT.JS</span>
+                    </div>
+                    <div class="body-skills__skill badge-skill">
+                      <img class="skill-icon" src="assets/img/next.png" />
+                      <span class="skill-name">NEXT.JS</span>
+                    </div>
+                    <div class="body-skills__skill badge-skill">
+                      <img class="skill-icon" src="assets/img/electron.png" />
+                      <span class="skill-name">ELECTRON</span>
+                    </div>
+                    <div class="body-skills__skill badge-skill">
+                      <img class="skill-icon" src="assets/img/tauri.png" />
+                      <span class="skill-name">TAURI</span>
+                    </div>
+                    <div class="body-skills__skill badge-skill">
+                      <img class="skill-icon" src="assets/img/angular.png" />
+                      <span class="skill-name">ANGULAR</span>
+                    </div>
+                    <div class="body-skills__skill badge-skill">
+                      <img class="skill-icon" src="assets/img/scss.png" />
+                      <span class="skill-name">SCSS</span>
+                    </div>
+                    <div class="body-skills__skill badge-skill">
+                      <img class="skill-icon" src="assets/img/figma.png" />
+                      <span class="skill-name">FIGMA</span>
+                    </div>
+                    <div class="body-skills__skill badge-skill">
+                      <img class="skill-icon" src="assets/img/wireframe.png" />
+                      <span class="skill-name">WIREFRAME</span>
+                    </div>
+                    <div class="body-skills__skill badge-skill more">
+                      <span class="skill-name">MORE+</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <button class="accordion-button" onclick="toggleAccordion(2)">
+                <img class="accordion-button__icon" alt="accordion icon" />
+              </button>
+            </div>
+            <div class="service-main__accordion accordion">
+              <div class="accordion-main">
+                <span class="main-head">Application Training</span>
+                <div class="main-body">
+                  <p class="body-description">
+                    App development, or application development, is the process
+                    of creating software applications. It involves planning,
+                    designing, coding, testing, and maintaining software.
+                  </p>
+                  <div class="body-skills">
+                    <div class="body-skills__skill badge-skill">
+                      <img class="skill-icon" src="assets/img/react.png" />
+                      <span class="skill-name">REACT.JS</span>
+                    </div>
+                    <div class="body-skills__skill badge-skill">
+                      <img class="skill-icon" src="assets/img/next.png" />
+                      <span class="skill-name">NEXT.JS</span>
+                    </div>
+                    <div class="body-skills__skill badge-skill">
+                      <img class="skill-icon" src="assets/img/electron.png" />
+                      <span class="skill-name">ELECTRON</span>
+                    </div>
+                    <div class="body-skills__skill badge-skill">
+                      <img class="skill-icon" src="assets/img/tauri.png" />
+                      <span class="skill-name">TAURI</span>
+                    </div>
+                    <div class="body-skills__skill badge-skill">
+                      <img class="skill-icon" src="assets/img/angular.png" />
+                      <span class="skill-name">ANGULAR</span>
+                    </div>
+                    <div class="body-skills__skill badge-skill">
+                      <img class="skill-icon" src="assets/img/scss.png" />
+                      <span class="skill-name">SCSS</span>
+                    </div>
+                    <div class="body-skills__skill badge-skill">
+                      <img class="skill-icon" src="assets/img/figma.png" />
+                      <span class="skill-name">FIGMA</span>
+                    </div>
+                    <div class="body-skills__skill badge-skill">
+                      <img class="skill-icon" src="assets/img/wireframe.png" />
+                      <span class="skill-name">WIREFRAME</span>
+                    </div>
+                    <div class="body-skills__skill badge-skill more">
+                      <span class="skill-name">MORE+</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <button class="accordion-button" onclick="toggleAccordion(3)">
+                <img class="accordion-button__icon" alt="accordion icon" />
+              </button>
+            </div>
+            <div class="service-main__accordion accordion">
+              <div class="accordion-main">
+                <span class="main-head"
+                  >Object Modeling, UML and Design Patterns</span
+                >
+                <div class="main-body">
+                  <p class="body-description">
+                    App development, or application development, is the process
+                    of creating software applications. It involves planning,
+                    designing, coding, testing, and maintaining software.
+                  </p>
+                  <div class="body-skills">
+                    <div class="body-skills__skill badge-skill">
+                      <img class="skill-icon" src="assets/img/react.png" />
+                      <span class="skill-name">REACT.JS</span>
+                    </div>
+                    <div class="body-skills__skill badge-skill">
+                      <img class="skill-icon" src="assets/img/next.png" />
+                      <span class="skill-name">NEXT.JS</span>
+                    </div>
+                    <div class="body-skills__skill badge-skill">
+                      <img class="skill-icon" src="assets/img/electron.png" />
+                      <span class="skill-name">ELECTRON</span>
+                    </div>
+                    <div class="body-skills__skill badge-skill">
+                      <img class="skill-icon" src="assets/img/tauri.png" />
+                      <span class="skill-name">TAURI</span>
+                    </div>
+                    <div class="body-skills__skill badge-skill">
+                      <img class="skill-icon" src="assets/img/angular.png" />
+                      <span class="skill-name">ANGULAR</span>
+                    </div>
+                    <div class="body-skills__skill badge-skill">
+                      <img class="skill-icon" src="assets/img/scss.png" />
+                      <span class="skill-name">SCSS</span>
+                    </div>
+                    <div class="body-skills__skill badge-skill">
+                      <img class="skill-icon" src="assets/img/figma.png" />
+                      <span class="skill-name">FIGMA</span>
+                    </div>
+                    <div class="body-skills__skill badge-skill">
+                      <img class="skill-icon" src="assets/img/wireframe.png" />
+                      <span class="skill-name">WIREFRAME</span>
+                    </div>
+                    <div class="body-skills__skill badge-skill more">
+                      <span class="skill-name">MORE+</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <button class="accordion-button" onclick="toggleAccordion(4)">
+                <img class="accordion-button__icon" alt="accordion icon" />
+              </button>
+            </div>
+            <div class="service-main__accordion accordion">
+              <div class="accordion-main">
+                <span class="main-head"
+                  >Microsoft Web and Communication Services</span
+                >
+                <div class="main-body">
+                  <p class="body-description">
+                    App development, or application development, is the process
+                    of creating software applications. It involves planning,
+                    designing, coding, testing, and maintaining software.
+                  </p>
+                  <div class="body-skills">
+                    <div class="body-skills__skill badge-skill">
+                      <img class="skill-icon" src="assets/img/react.png" />
+                      <span class="skill-name">REACT.JS</span>
+                    </div>
+                    <div class="body-skills__skill badge-skill">
+                      <img class="skill-icon" src="assets/img/next.png" />
+                      <span class="skill-name">NEXT.JS</span>
+                    </div>
+                    <div class="body-skills__skill badge-skill">
+                      <img class="skill-icon" src="assets/img/electron.png" />
+                      <span class="skill-name">ELECTRON</span>
+                    </div>
+                    <div class="body-skills__skill badge-skill">
+                      <img class="skill-icon" src="assets/img/tauri.png" />
+                      <span class="skill-name">TAURI</span>
+                    </div>
+                    <div class="body-skills__skill badge-skill">
+                      <img class="skill-icon" src="assets/img/angular.png" />
+                      <span class="skill-name">ANGULAR</span>
+                    </div>
+                    <div class="body-skills__skill badge-skill">
+                      <img class="skill-icon" src="assets/img/scss.png" />
+                      <span class="skill-name">SCSS</span>
+                    </div>
+                    <div class="body-skills__skill badge-skill">
+                      <img class="skill-icon" src="assets/img/figma.png" />
+                      <span class="skill-name">FIGMA</span>
+                    </div>
+                    <div class="body-skills__skill badge-skill">
+                      <img class="skill-icon" src="assets/img/wireframe.png" />
+                      <span class="skill-name">WIREFRAME</span>
+                    </div>
+                    <div class="body-skills__skill badge-skill more">
+                      <span class="skill-name">MORE+</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <button class="accordion-button" onclick="toggleAccordion(5)">
+                <img class="accordion-button__icon" alt="accordion icon" />
+              </button>
+            </div>
+          </div>
+          <button class="service-button button-primary">
+            CONTACT ME
+          </button>
+        </div>
+        <picture class="service-background">
+          <img
+            src="assets/img/service-background.png"
+            alt="Service Background"
+          />
+        </picture>
+      </section>
+      <!-- End Service Section -->
+
+      <!-- Begin Recent Section -->
+      <section id="recent" class="recent">
+        <div class="container">
+          <div class="recent-head">
+            <h2 class="recent-head__title">Recent Work</h2>
+            <button class="recent-head__button button-secondary white bordered">
+              <span class="button-secondary__text">VIEW ALL WORK</span>
+              <img
+                class="button-secondary__icon"
+                src="assets/img/right(dark).png"
+                alt="Right"
+              />
+            </button>
+          </div>
+          <ul class="recent-body">
+            <li class="recent-body__card card card-recent">
+              <img
+                class="card-recent__image"
+                src="assets/img/recent1.png"
+                alt="Recent"
+              />
+              <span class="card-recent__name">Galaxia Branding</span>
+            </li>
+            <li class="recent-body__card card card-recent">
+              <img
+                class="card-recent__image"
+                src="assets/img/recent2.png"
+                alt="Recent"
+              />
+              <span class="card-recent__name">John Mayer NYC</span>
+            </li>
+            <li class="recent-body__card card card-recent">
+              <img
+                class="card-recent__image"
+                src="assets/img/recent3.png"
+                alt="Recent"
+              />
+              <span class="card-recent__name">Nayzak Patterns</span>
+            </li>
+            <li class="recent-body__card card card-recent">
+              <img
+                class="card-recent__image"
+                src="assets/img/recent4.png"
+                alt="Recent"
+              />
+              <span class="card-recent__name">Crave Chips</span>
+            </li>
+          </ul>
+        </div>
+      </section>
+      <!-- End Recent Section -->
+
+      <!-- Begin Experience Section -->
+      <section id="experience" class="experience">
+        <div class="container">
+          <div class="experience-head">
+            <div class="experience-head__badge badge">
+              <img
+                class="badge-icon"
+                src="assets/img/circle(blue).png"
+                alt="Circle"
+              />
+              <span class="badge-text">Experience</span>
+            </div>
+            <h2 class="experience-head__title">Relevance Experiences</h2>
+          </div>
+          <div class="experience-body">
+            <picture class="body-image">
+              <img src="assets/img/graphic.png" alt="graphic" />
+            </picture>
+            <div class="body-group">
+              <div class="group-cards">
+                <div class="group-cards__card card card-experience">
+                  <img
+                    class="experience-icon"
+                    src="assets/img/star.png"
+                    alt="Star"
+                  />
+                  <div class="experience-info">
+                    <div class="info-head">
+                      <h6 class="head-title">Senior Software Engineer</h6>
+                      <div class="head-job">
+                        <span class="head-job__name"
+                          >JB System Consulting
+                        </span>
+                        <span class="head-job__type"> • Remote</span>
+                        <span class="head-job__period">
+                          • 1.5 years - present</span
+                        >
+                      </div>
+                    </div>
+                    <p class="info-body">
+                      I responsible for Software engineering for the company and
+                      helping the comapny growth more than 15%.
+                    </p>
+                  </div>
+                </div>
+                <div class="group-cards__card card card-experience">
+                  <img
+                    class="experience-icon"
+                    src="assets/img/star.png"
+                    alt="Star"
+                  />
+                  <div class="experience-info">
+                    <div class="info-head">
+                      <h6 class="head-title">Senior Consultant & Tech Lead</h6>
+                      <div class="head-job">
+                        <span class="head-job__name">RSI / SPARQ </span>
+                        <span class="head-job__type"> • Remote</span>
+                        <span class="head-job__period"> • 3 years</span>
+                      </div>
+                    </div>
+                    <p class="info-body">
+                      I responsible for Software engineering for the company and
+                      helping the comapny growth more than 15%.
+                    </p>
+                  </div>
+                </div>
+                <div class="group-cards__card card card-experience">
+                  <img
+                    class="experience-icon"
+                    src="assets/img/star.png"
+                    alt="Star"
+                  />
+                  <div class="experience-info">
+                    <div class="info-head">
+                      <h6 class="head-title">Senior Software Engineer</h6>
+                      <div class="head-job">
+                        <span class="head-job__name">ASRT </span>
+                        <span class="head-job__type"> • Remote</span>
+                        <span class="head-job__period"> • 5.5 years</span>
+                      </div>
+                    </div>
+                    <p class="info-body">
+                      I responsible for Software engineering for the company and
+                      helping the comapny growth more than 15%.
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <div class="group-buttons">
+                <button
+                  class="group-buttons__button button-secondary white bordered"
+                >
+                  <span class="button-secondary__text"
+                    >SEE All EXPERIENCE
+                  </span>
+                  <img
+                    class="button-secondary__icon"
+                    src="assets/img/right(dark).png"
+                    alt="Right"
+                  />
+                </button>
+                <button class="group-buttons__button button-secondary">
+                  <span class="button-secondary__text">CONTACT ME</span>
+                  <img
+                    class="button-secondary__icon"
+                    src="assets/img/right.png"
+                    alt="Right"
+                  />
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- End Experience Section -->
+
+      <!-- Begin Testimonial Section -->
+      <section id="testimonial" class="testimonial">
+        <div class="container">
+          <div class="testimonial-head">
+            <div class="testimonial-head__badge badge black">
+              <img
+                class="badge-icon"
+                src="assets/img/circle(black).png"
+                alt="Circle"
+              />
+              <span class="badge-text">Testimonial</span>
+            </div>
+            <h2 class="testimonial-head__text">
+              What are the client feedback?
+            </h2>
+          </div>
+          <div class="testimonial-body">
+            <div class="slick">
+              <div class="card card-feedback">
+                <p class="feedback-description">
+                  "As the director of the college, I have witnessed Callum's
+                  remarkable growth as a designer. He has a keen eye for detail
+                  and a commendable dedication to his craft, which has set a
+                  high standard for his peers. Callum's work is a testament to
+                  his potential in the design industry."
+                </p>
+                <div class="feedback-info">
+                  <img
+                    class="info-photo"
+                    src="assets/img/paste2.png"
+                    alt="Photo"
+                  />
+                  <div class="info-name">
+                    <span class="info-name__text">Johny Cash</span>
+                    <span class="info-name__position">Founder of Cashapp</span>
+                  </div>
+                  <button class="info-button button-normal">
+                    Web & Mobile Design
+                  </button>
+                </div>
+              </div>
+              <div class="card card-feedback">
+                <p class="feedback-description">
+                  "As the director of the college, I have witnessed Callum's
+                  remarkable growth as a designer. He has a keen eye for detail
+                  and a commendable dedication to his craft, which has set a
+                  high standard for his peers. Callum's work is a testament to
+                  his potential in the design industry."
+                </p>
+                <div class="feedback-info">
+                  <img
+                    class="info-photo"
+                    src="assets/img/paste2.png"
+                    alt="Photo"
+                  />
+                  <div class="info-name">
+                    <span class="info-name__text">Johny Cash</span>
+                    <span class="info-name__position">Founder of Cashapp</span>
+                  </div>
+                  <button class="info-button button-normal">
+                    Web & Mobile Design
+                  </button>
+                </div>
+              </div>
+              <div class="card card-feedback">
+                <p class="feedback-description">
+                  "As the director of the college, I have witnessed Callum's
+                  remarkable growth as a designer. He has a keen eye for detail
+                  and a commendable dedication to his craft, which has set a
+                  high standard for his peers. Callum's work is a testament to
+                  his potential in the design industry."
+                </p>
+                <div class="feedback-info">
+                  <img
+                    class="info-photo"
+                    src="assets/img/paste2.png"
+                    alt="Photo"
+                  />
+                  <div class="info-name">
+                    <span class="info-name__text">Johny Cash</span>
+                    <span class="info-name__position">Founder of Cashapp</span>
+                  </div>
+                  <button class="info-button button-normal">
+                    Web & Mobile Design
+                  </button>
+                </div>
+              </div>
+              <div class="card card-feedback">
+                <p class="feedback-description">
+                  "As the director of the college, I have witnessed Callum's
+                  remarkable growth as a designer. He has a keen eye for detail
+                  and a commendable dedication to his craft, which has set a
+                  high standard for his peers. Callum's work is a testament to
+                  his potential in the design industry."
+                </p>
+                <div class="feedback-info">
+                  <img
+                    class="info-photo"
+                    src="assets/img/paste2.png"
+                    alt="Photo"
+                  />
+                  <div class="info-name">
+                    <span class="info-name__text">Johny Cash</span>
+                    <span class="info-name__position">Founder of Cashapp</span>
+                  </div>
+                  <button class="info-button button-normal">
+                    Web & Mobile Design
+                  </button>
+                </div>
+              </div>
+              <div class="card card-feedback">
+                <p class="feedback-description">
+                  "As the director of the college, I have witnessed Callum's
+                  remarkable growth as a designer. He has a keen eye for detail
+                  and a commendable dedication to his craft, which has set a
+                  high standard for his peers. Callum's work is a testament to
+                  his potential in the design industry."
+                </p>
+                <div class="feedback-info">
+                  <img
+                    class="info-photo"
+                    src="assets/img/paste2.png"
+                    alt="Photo"
+                  />
+                  <div class="info-name">
+                    <span class="info-name__text">Johny Cash</span>
+                    <span class="info-name__position">Founder of Cashapp</span>
+                  </div>
+                  <button class="info-button button-normal">
+                    Web & Mobile Design
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+          <button class="testimonial-button button-secondary white bordered">
+            <span class="button-secondary__text">VIEW All TESTIMONIEAL </span>
+            <img
+              class="button-secondary__icon"
+              src="assets/img/right(dark).png"
+              alt="Right"
+            />
+          </button>
+        </div>
+      </section>
+      <!-- End Testimonial Section -->
+
+      <!-- Begin Idea Section -->
+      <section id="idea" class="idea">
+        <div class="container">
+          <div class="idea-talk">
+            <h2 class="idea-talk__title">Have an idea?<br />Let's talk</h2>
+            <p class="idea-talk__description">
+              Visually attractive design from concept to final result. We create
+              solutions that are bold and forward-looking.
+            </p>
+          </div>
+          <button class="idea-contact button-secondary">
+            <span class="button-secondary__text">CONTACT ME</span>
+            <img
+              class="button-secondary__icon"
+              src="assets/img/right.png"
+              alt="Right"
+            />
+          </button>
+        </div>
+      </section>
+      <!-- End Idea Section -->
+    </main>
+    <!-- /Main -->
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-manager">
+          <img
+            class="footer-manager__photo"
+            src="assets/img/manager.png"
+            alt="Jim Boyd"
+          />
+          <span class="footer-manager__name">Jim Boyd</span>
+        </div>
+        <div class="footer-social">
+          <a href="#" class="footer-social__link facebook"
+            ><img src="assets/img/facebook.png" alt="Facebook"
+          /></a>
+          <a href="#" class="footer-social__link instagram"
+            ><img src="assets/img/instagram.png" alt="Instagram"
+          /></a>
+          <a href="#" class="footer-social__link twitter"
+            ><img src="assets/img/twitter.png" alt="Twitter"
+          /></a>
+          <a href="#" class="footer-social__link email"
+            ><img src="assets/img/email.png" alt="Email"
+          /></a>
+        </div>
+        <button class="footer-contact">
+          <img
+            class="footer-contact__icon"
+            src="assets/img/message.png"
+            alt="Message"
+          /><span class="footer-contact__text"
+            >Contact Me <strong>Now</strong></span
+          >
+        </button>
+        <span class="footer-copyright">© 2025 Jim Boyd</span>
+      </div>
+    </footer>
+    <!-- /Footer -->
+
+    <!-- Scripts -->
+    <script src="assets/js/vendor/jquery-3.7.0.min.js"></script>
+    <script src="https://code.jquery.com/jquery-2.2.0.min.js"></script>
+    <script src="assets/js/vendor/slick/slick.js"></script>
+    <script src="assets/js/slick-helper.js"></script>
+    <script src="assets/js/libs.min.js"></script>
+    <script src="assets/js/main.min.js"></script>
+    <script src="assets/js/consulting.js"></script>
+    <!-- /Scripts -->
+  </body>
+</html>

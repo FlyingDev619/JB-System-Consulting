@@ -1,0 +1,85 @@
+.button {
+  &-primary {
+    border: none;
+    border-radius: 16px;
+    padding: 8.5px 20px;
+    background-color: #2a2a28;
+    font: 500 14px SF Pro Display;
+    line-height: 160%;
+    letter-spacing: -2%;
+    color: white;
+
+    &:hover {
+      cursor: pointer;
+      background-color: #80807e;
+    }
+  }
+
+  &-secondary {
+    border: none;
+    border-radius: 16px;
+    padding: 12px 24px;
+    background-color: #2a2a28;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 10px;
+    width: fit-content;
+
+    &__text {
+      font: 700 14px / 24px SF Pro Display;
+      letter-spacing: -2%;
+      white-space: nowrap;
+      color: white;
+    }
+
+    &__icon {
+      width: 24px;
+      height: 24px;
+    }
+
+    &.white {
+      width: fit-content;
+      background-color: white;
+
+      .button-secondary__text {
+        color: #2a2a28;
+      }
+
+      &.bordered {
+        border: 1px solid #2a2a28;
+        box-shadow: 0px 2px 0px 0px black;
+
+        &:hover {
+          background-color: grey;
+        }
+      }
+    }
+
+    &:hover {
+      cursor: pointer;
+      background-color: #80807e;
+    }
+  }
+
+  &-normal {
+    border-radius: 100px;
+    padding: 8px 16px;
+    height: fit-content;
+    background-color: #ffb381;
+    font: 500 16px / 24px SF Pro Display;
+    letter-spacing: -1%;
+    color: #2a2a28;
+
+    @include mq(tablet, max) {
+      border: none;
+      padding: 8px 16px;
+      font: 500 14px / 20px SF Pro Display;
+    }
+
+    &:hover {
+      cursor: pointer;
+      background-color: #80807e;
+    }
+  }
+}

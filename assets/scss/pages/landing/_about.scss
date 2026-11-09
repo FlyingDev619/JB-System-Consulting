@@ -1,0 +1,79 @@
+.about {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  width: 100%;
+
+  & .container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 50px;
+    margin: 0;
+    padding: 0;
+
+    @include mq(tablet, max) {
+      gap: 0px;
+    }
+  }
+
+  &-introduction {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+    padding: 100px 150px 0px 150px;
+    max-width: 1440px;
+
+    @include mq(desktop, max) {
+      padding: 50px 50px 0px 50px;
+    }
+
+    @include mq(tablet-wide, max) {
+      padding: 50px 24px 0px 24px;
+    }
+
+    .introduction {
+      &-text {
+        font: 500 48px / 60px SF Pro Display;
+        letter-spacing: -1%;
+        text-align: center;
+        color: #2a2a28;
+
+        @include mq(desktop, max) {
+          font: 500 32px / 40px SF Pro Display;
+        }
+
+        span {
+          color: #989996;
+        }
+      }
+    }
+  }
+
+  &-pill {
+    position: relative;
+    width: 100%;
+    height: 347px;
+
+    @include mq(desktop, max) {
+      height: 317px;
+    }
+
+    img {
+      position: absolute;
+      top: -10px;
+      left: 0px;
+      min-width: 1420px;
+
+      @include mq(desktop, max) {
+        left: -80px;
+        min-width: 1320px;
+      }
+    }
+
+    @include mq(desktop-ultra, max) {
+      overflow: hidden;
+    }
+  }
+}
